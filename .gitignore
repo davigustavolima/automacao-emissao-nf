@@ -1,0 +1,19 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Notas fiscais geradas pela automação (saída, não precisa versionar)
+NFs/
+*.xml
+
+# Chromedriver baixado pelo webdriver_manager
+.wdm/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
